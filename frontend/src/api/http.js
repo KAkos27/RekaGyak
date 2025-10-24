@@ -1,15 +1,5 @@
-import { httpClient } from "./axios";
+// export const fetchData = async () => {}; majd megmutatom
 
-export const fetchData = async () => {
-    const { data } = await httpClient.get("users");
+// export const postData = async (payload) => {}; ilyen objectet vár -> {name: Réka, email: reka@gmail.com, password: titok}
 
-    return data;
-};
-
-export const postData = async (payload) => {
-    await httpClient.post("users", payload);
-};
-
-export const deleteData = async (id) => {
-    await httpClient.delete("users/" + id);
-};
+// export const deleteData = async (id) => {}; egy id-t vár ami alapján töröl

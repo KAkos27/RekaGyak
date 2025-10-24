@@ -1,5 +1,3 @@
-import axios from "axios";
+// export const httpClient; -> majd megmutatom
 
-export const httpClient = axios.create({
-    baseURL: "http://localhost:8000/api/",
-});
+// "http://localhost:8000/api/"
